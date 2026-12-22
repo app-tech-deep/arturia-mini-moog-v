@@ -62,3 +62,4 @@ Turn off the effects and learn the basic three-oscillator signal path first. Ado
 Arturia and Mini Moog V are trademarks of their respective owners. This page is an independent write-up for Windows users and is not affiliated with or endorsed by Arturia. Behaviour can differ between plug-in versions.
 
 <!-- m:94792cc06d -->
+
